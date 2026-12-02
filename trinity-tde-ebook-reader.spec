@@ -17,10 +17,10 @@
 
 Name:			trinity-%{tde_pkg}
 Version:		14.1.6
-Release:		1
+Release:		2
 Summary:		e-book reader for TDE
 Group:			Applications/Publishing
-URL:			http://www.trinitydesktop.org/
+URL:			https://www.trinitydesktop.org/
 
 License:	GPLv2+
 
